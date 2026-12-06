@@ -12,7 +12,7 @@ The following post was speculative and written before much of the published work
 
 The post has since been updated to be more concise but holds much of the same content.
 The original title of the post was `OpenAI's LLM Wins IMO Gold: A Breakthrough in General-Purpose Reasoning`.
-For a more up-to-date take on multi-agent LLM RL, see: https://www.gr.inc/releases/avalon-m1
+For a more up-to-date take on multi-agent LLM RL, see: [Avalon-M1](https://www.gr.inc/releases/avalon-m1)
 
 ## What Just Happened?
 
