@@ -7,12 +7,14 @@ redirect_from:
   - /about.html
 ---
 
-I recently graduated with an MEng from MIT on exchange as a Computer Science exchange student from Imperial College London where I ranked first in my cohort.
+I am a researcher at [General Reasoning](https://www.gr.inc), where I train language models.
 
-I am currently working on research in multimodal LLM reasoning with reinforcement learning and AI for education in the Multisensory Intelligence group at the MIT Media Lab under the supervision of [Paul Liang](https://pliang279.github.io/).
+I have an MEng from MIT on exchange as a Computer Science student from Imperial College London where I ranked first in my cohort.
 
-I am also interested in multi-agent learning, test-time adaptation (e.g. ARC-AGI) and evolutionary algorithms.
+I worked on research in multimodal LLM reasoning with reinforcement learning, AI for education, and multi-agent reinforcement learning in the Multisensory Intelligence group at the MIT Media Lab under the supervision of [Paul Liang](https://pliang279.github.io/).
 
-I previously did research under the supervision of [Ronald Clark](https://www.ron-clark.com/) at Imperial College London, where I created a system to perform RGB-D SLAM (Simultaneous Localization and Mapping) using Neural Ordinary Differential Equations (Neural ODEs).
+I also worked on On-Policy Context Distillation (now known as OPSD) as an independent researcher.
 
-I previously interned as a Software Engineer at Maven Securities, and at Marshall Wace, where I worked on automated prompt engineering, LLM evaluation, and developing LLM agents.
+I previously did research under the supervision of [Ronald Clark](https://www.ron-clark.com/) at Imperial College London, where I created a system to perform RGB-D SLAM (Simultaneous Localization and Mapping) using Neural Ordinary Differential Equations.
+
+Before General Reasoning, I worked at [RunLocal](https://www.runlocal.ai) optimising neural networks, and at [Maven Securities](https://www.mavensecurities.com) and [Marshall Wace](https://www.mwam.com), where I built out infrastructure for algorithmic trading, LLM agents and evals.
